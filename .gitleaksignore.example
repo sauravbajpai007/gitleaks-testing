@@ -1,0 +1,8 @@
+# Example .gitleaksignore file
+# Copy this to .gitleaksignore and add patterns you want to exclude from scanning
+# 
+# To test the pipeline, you can temporarily ignore the test file:
+# test-secrets.txt
+#
+# After testing, remove this file or the ignore pattern to ensure real secrets are caught
+

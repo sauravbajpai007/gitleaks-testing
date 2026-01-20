@@ -1,0 +1,23 @@
+[
+ {
+  "RuleID": "jwt",
+  "Description": "Uncovered a JSON Web Token, which may lead to unauthorized access to web applications and sensitive user data.",
+  "StartLine": 60,
+  "EndLine": 60,
+  "StartColumn": 24,
+  "EndColumn": 178,
+  "Match": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
+  "Secret": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
+  "File": "test-secrets.txt",
+  "SymlinkFile": "",
+  "Commit": "74981f57c21a56d3db880bdd4e3a7af6550ea68f",
+  "Link": "https://github.com/sauravbajpai007/gitleaks-testing/blob/74981f57c21a56d3db880bdd4e3a7af6550ea68f/test-secrets.txt#L60",
+  "Entropy": 5.4440703,
+  "Author": "saurav",
+  "Email": "sbajpai@systango.com",
+  "Date": "2026-01-20T08:26:53Z",
+  "Message": "test: Update test secrets with better patterns",
+  "Tags": [],
+  "Fingerprint": "74981f57c21a56d3db880bdd4e3a7af6550ea68f:test-secrets.txt:jwt:60"
+ }
+]

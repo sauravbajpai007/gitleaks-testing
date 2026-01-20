@@ -1,0 +1,23 @@
+
+    ○
+    │╲
+    │ ○
+    ○ ░
+    ░    gitleaks
+
+Finding:     ...thorization: Bearer [1;3;meyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE...[0m
+Secret:      [1;3;meyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE...[0m
+RuleID:      jwt
+Entropy:     5.444070
+File:        test-secrets.txt
+Line:        60
+Commit:      74981f57c21a56d3db880bdd4e3a7af6550ea68f
+Author:      saurav
+Email:       sbajpai@systango.com
+Date:        2026-01-20T08:26:53Z
+Fingerprint: 74981f57c21a56d3db880bdd4e3a7af6550ea68f:test-secrets.txt:jwt:60
+Link:        https://github.com/sauravbajpai007/gitleaks-testing/blob/74981f57c21a56d3db880bdd4e3a7af6550ea68f/test-secrets.txt#L60
+
+[90m1:57PM[0m [32mINF[0m [1m3 commits scanned.[0m
+[90m1:57PM[0m [32mINF[0m [1mscanned ~2720 bytes (2.72 KB) in 389ms[0m
+[90m1:57PM[0m [33mWRN[0m [1mleaks found: 1[0m
